@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Area-52 — Realm Characters</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="title-block">
+        <h1>Area-52 <span class="muted">— Realm Characters</span></h1>
+        <p class="sub">A clean, interactive listing of active characters on the Area-52 (US) realm.</p>
+      </div>
+
+      <div class="stats-row" aria-hidden="false">
+        <div class="stat">
+          <div class="stat-value" id="stat-alliance">—</div>
+          <div class="stat-label">Alliance</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" id="stat-horde">—</div>
+          <div class="stat-label">Horde</div>
+        </div>
+        <div class="stat">
+          <div class="stat-value" id="stat-overall">—</div>
+          <div class="stat-label">Overall</div>
+        </div>
+        <div class="stat updated" id="stat-updated">Last updated: —</div>
+      </div>
+
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search characters, class or guild…" aria-label="Search characters">
+        <div class="filters" role="group" aria-label="Faction filters">
+          <button class="chip active" data-faction="all">All</button>
+          <button class="chip" data-faction="Alliance">Alliance</button>
+          <button class="chip" data-faction="Horde">Horde</button>
+        </div>
+        <select id="sort" aria-label="Sort characters">
+          <option value="name">Sort: Name</option>
+          <option value="level_desc">Sort: Level (high→low)</option>
+          <option value="last_online">Sort: Last online</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content" id="main">
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-inner" role="document">
+      <button id="modal-close" class="btn-close" aria-label="Close details">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer class="container footer">
+    <p>Data: local <code>data/characters.json</code>. Inspired by realm population pages.</p>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

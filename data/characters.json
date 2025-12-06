@@ -1,0 +1,58 @@
+[
+  {
+    "id":"char-01",
+    "name":"Zaroth the Swift",
+    "level":70,
+    "class":"Rogue",
+    "race":"Blood Elf",
+    "faction":"Horde",
+    "guild":"Something Epic",
+    "role":"DPS",
+    "lastOnline":"2025-12-05T17:03:00Z",
+    "avatar":"https://api.dicebear.com/6.x/identicon/svg?seed=Zaroth",
+    "description":"Master infiltrator and master of evasion.",
+    "achievements":["Master Rogue","Shadow Attacker"]
+  },
+  {
+    "id":"char-02",
+    "name":"Ilyssia Dawnbreeze",
+    "level":70,
+    "class":"Priest",
+    "race":"Night Elf",
+    "faction":"Alliance",
+    "guild":"Knights of Serenity",
+    "role":"Healer",
+    "lastOnline":"2025-12-04T15:20:00Z",
+    "avatar":"https://api.dicebear.com/6.x/identicon/svg?seed=Ilyssia",
+    "description":"A healer with deep compassion and arcane knowledge.",
+    "achievements":["Grand Healer"]
+  },
+  {
+    "id":"char-03",
+    "name":"Rokthar",
+    "level":68,
+    "class":"Warrior",
+    "race":"Orc",
+    "faction":"Horde",
+    "guild":"Murloc Madness",
+    "role":"Tank",
+    "lastOnline":"2025-12-02T09:12:00Z",
+    "avatar":"https://api.dicebear.com/6.x/identicon/svg?seed=Rokthar",
+    "description":"Wall of resilience — veteran raid tank.",
+    "achievements":["Iron Wall"]
+  },
+  {
+    "id":"char-04",
+    "name":"Aelene",
+    "level":70,
+    "class":"Mage",
+    "race":"Human",
+    "faction":"Alliance",
+    "guild":"",
+    "role":"DPS",
+    "lastOnline":"2025-12-05T10:05:00Z",
+    "avatar":"https://api.dicebear.com/6.x/identicon/svg?seed=Aelene",
+    "description":"Arcane scholar exploring magic in Netherstorm.",
+    "achievements":["Arcane Master"]
+  }
+]
